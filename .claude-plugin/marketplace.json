@@ -1,0 +1,13 @@
+{
+  "name": "servicios-culturales-marketplace",
+  "owner": {
+    "name": "Unidad de Servicios Culturales"
+  },
+  "plugins": [
+    {
+      "name": "servicios-culturales",
+      "source": "./",
+      "description": "Gestión cultural, administración, contenido multired (Facebook, Instagram, TikTok) y monitoreo de competencia."
+    }
+  ]
+}

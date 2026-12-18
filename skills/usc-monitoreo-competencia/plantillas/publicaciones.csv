@@ -1,0 +1,15 @@
+fecha,hora,red,cuenta,tipo,pilar,reacciones,comentarios,compartidos,guardados,vistas,seguidores,url,notas
+2026-11-03,19:00,instagram,@cuenta_propia,reel,detras de escena,320,18,25,40,5400,4200,,Ejemplo: borra estas filas
+2026-11-05,12:30,instagram,@cuenta_propia,carrusel,agenda cultural,150,6,12,30,,4200,,
+2026-11-06,18:00,instagram,@cuenta_propia,reel,talento universitario,410,22,31,55,7300,4210,,
+2026-11-04,20:00,instagram,@competidor_1,reel,agenda cultural,600,40,50,70,12000,9800,,
+2026-11-07,13:00,instagram,@competidor_1,foto,resultados,210,9,4,6,,9800,,
+2026-11-08,19:30,instagram,@competidor_1,reel,detras de escena,520,35,44,61,9800,9810,,
+2026-11-03,10:00,facebook,Cuenta propia,video,agenda cultural,95,12,30,,2100,15000,,
+2026-11-06,17:00,facebook,Cuenta propia,foto,resultados,140,20,8,,,15000,,
+2026-11-04,09:00,facebook,Competidor 1,album,agenda cultural,260,31,45,,,22000,,
+2026-11-07,19:00,facebook,Competidor 1,video,detras de escena,180,15,22,,4300,22000,,
+2026-11-05,20:00,tiktok,@cuenta_propia,video,detras de escena,880,40,60,90,14000,2100,,
+2026-11-08,21:00,tiktok,@cuenta_propia,video,agenda cultural,150,8,5,10,2600,2120,,
+2026-11-05,19:00,tiktok,@competidor_1,video,talento universitario,2400,120,300,260,41000,8700,,
+2026-11-07,20:30,tiktok,@competidor_1,video,talento universitario,1900,95,180,210,33000,8750,,
