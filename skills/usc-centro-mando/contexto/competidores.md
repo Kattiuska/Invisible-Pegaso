@@ -24,5 +24,5 @@
 | Red | Usuario | Seguidores al [fecha] |
 |---|---|---|
 | Facebook | | |
-| Instagram | | |
+| Instagram | @cultura_cato | |
 | TikTok | | |

@@ -9,7 +9,7 @@
 - **Ciudad:** Cuenca, Azuay
 - **Cuentas oficiales:**
   - Facebook: [POR COMPLETAR: URL]
-  - Instagram: [POR COMPLETAR: @usuario]
+  - Instagram: [@cultura_cato](https://www.instagram.com/cultura_cato)
   - TikTok: [POR COMPLETAR: @usuario]
   - Sitio web: [POR COMPLETAR]
 
