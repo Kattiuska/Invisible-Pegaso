@@ -23,6 +23,6 @@
 
 | Red | Usuario | Seguidores al [fecha] |
 |---|---|---|
-| Facebook | | |
+| Facebook | Cultura Universidad Católica de Cuenca (id 61555469741389) | |
 | Instagram | @cultura_cato | |
-| TikTok | | |
+| TikTok | @culturauc | |

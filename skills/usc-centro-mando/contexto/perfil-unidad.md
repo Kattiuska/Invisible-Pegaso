@@ -8,9 +8,9 @@
 - **Unidad:** Unidad de Servicios Culturales
 - **Ciudad:** Cuenca, Azuay
 - **Cuentas oficiales:**
-  - Facebook: [POR COMPLETAR: URL]
+  - Facebook: [Cultura Universidad Católica de Cuenca](https://www.facebook.com/profile.php?id=61555469741389)
   - Instagram: [@cultura_cato](https://www.instagram.com/cultura_cato)
-  - TikTok: [POR COMPLETAR: @usuario]
+  - TikTok: [@culturauc](https://www.tiktok.com/@culturauc)
   - Sitio web: [POR COMPLETAR]
 
 ## Frentes de trabajo
