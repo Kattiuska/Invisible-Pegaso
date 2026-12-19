@@ -22,7 +22,7 @@ El objetivo no es copiar: es **encontrar lo que el público ya premia y lo que n
 Si `competidores.md` está vacío o incompleto:
 
 1. Propón candidatos por tipo (directa, atención local, aspiracional). Si hay búsqueda web disponible, búscalos y verifica que las cuentas existen y están activas (última publicación hace menos de 30 días).
-2. Pide a la persona que elija de 4 a 8 cuentas.
+2. Pide a la persona que elija de 4 a 8 cuentas para el nivel 1 (análisis completo); el resto va al nivel 2 (seguimiento ligero de las 3 publicaciones top por mes).
 3. Actualiza `competidores.md` con los usuarios de cada red.
 4. Haz una **ficha por cuenta** con `plantillas/ficha-competidor.md`.
 
